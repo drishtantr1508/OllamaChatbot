@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlmodel
+psycopg2-binary
+streamlit
+python-dotenv
+httpx
+ollama
+langchain==0.2.14
+langchain-community==0.2.12
+langchain-ollama
+chromadb
+pypdf
+python-multipart
+langchain-chroma
